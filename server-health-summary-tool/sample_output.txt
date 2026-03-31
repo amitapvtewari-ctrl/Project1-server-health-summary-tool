@@ -1,0 +1,11 @@
+Server Health Summary
+---------------------
+Server Name   : web01
+CPU Usage     : 42% (OK)
+RAM Usage     : 68% (OK)
+Disk Usage    : 81% (WARNING)
+Uptime        : 12 days
+Backup Status : Success (OK)
+
+Overall Health: WARNING
+Reason        : Disk usage is high

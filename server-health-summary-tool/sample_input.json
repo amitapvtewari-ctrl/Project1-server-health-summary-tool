@@ -1,0 +1,8 @@
+{
+  "server_name": "web01",
+  "cpu": 42,
+  "ram": 68,
+  "disk": 81,
+  "uptime_days": 12,
+  "backup_status": "Success"
+}
